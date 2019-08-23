@@ -5,5 +5,7 @@
 |Day|4|
 ## SUBMIT
 **C.P**:-
-``MAHARDHI``
+``MAHARSHI``
 https://images.app.goo.gl/HJmpxfvuCHtXsyG67
+|This class is more interesting
+*We are learning more, unknown ideas
