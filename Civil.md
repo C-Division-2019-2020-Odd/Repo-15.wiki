@@ -5,5 +5,4 @@
 |Day|4|
 ## SUBMIT
 **C.P**:-
-``KABALI``
-Image
+``MAHARSHI``
