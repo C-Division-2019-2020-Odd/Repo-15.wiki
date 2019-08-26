@@ -2,3 +2,12 @@
 
 ## WORKING PRINCIPLE
 `` IT WORKS ON PRINCIPLE OF DC MOTOR``
+
+``A DC Motor is an electrical machine which converts electrical energy into mechanical energy.``
+``The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field,it experiences a mechanical force.``
+
+``The direction of the mechanical force is given by Fleming's left hand rule and its magnitude is given by F=BIL newton.``
+## WORKING OF DC MOTOR
+``Consider apart of a multipolar DC motor as shown in the figure below.When the terminals of the motor are conneted to an external source of DC supply.``
+
+``the field magnets are exicted developing alternate North and South poles``
