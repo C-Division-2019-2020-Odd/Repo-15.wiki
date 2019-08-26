@@ -13,16 +13,12 @@
 ``Consider apart of a multipolar DC motor as shown in the figure below.When the terminals of the motor are conneted to an external source of DC supply.``
 `` the armature conductors carry currents``
 ``imaze``
-Alll
+``All conductors under North-pole carry currents in one direction while all conductors under South-pole carry currents  in the opposite direction``
+`` since each armature conductor is carrying current and is placed in yhe magnetic field ,a mechanical force act on it the field magnets are exicted developing alternate North and South poles``
+`` on applying Fleming's right hand rule , it is clear that force on each conductor is tending to rotate the armature in the anticlockwise direction.all these forces add together to produce a driving atoque which sets the armature rotates.``
+
+`` When conductor moves from one side of a brush to the other,the current in that conductor is reversed . At the same time, it comes under the influence of the nextpole which is of opposite polarity.
+``Consequently, the direction of the force on the conductor remains the same.``
+`` It should be noted that the function of a commutator in the motor is the same as in a generator.By reversing current in each conductor   as it asses form one pole to another , it helps to develop a continous and unidirectional toque ``
 
 
-
-
-
-
-
-
-
-
-
-``the field magnets are exicted developing alternate North and South poles``
