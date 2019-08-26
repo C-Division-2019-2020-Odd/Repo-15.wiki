@@ -19,6 +19,6 @@
 
 `` When conductor moves from one side of a brush to the other,the current in that conductor is reversed . At the same time, it comes under the influence of the nextpole which is of opposite polarity.
 ``Consequently, the direction of the force on the conductor remains the same.``
-`` It should be noted that the function of a commutator in the motor is the same as in a generator.By reversing current in each conductor   as it asses form one pole to another , it helps to develop a continous and unidirectional toque ``
+`` It should be noted that the function of a commutator in the motor is the same as in a generator.By reversing current in each conductor   as it asses form one pole to another , it helps to develop a continous and unidirectional torque ``
 
 
