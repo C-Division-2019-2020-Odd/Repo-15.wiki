@@ -11,5 +11,18 @@
 ## WORKING OF DC MOTOR
 
 ``Consider apart of a multipolar DC motor as shown in the figure below.When the terminals of the motor are conneted to an external source of DC supply.``
+`` the armature conductors carry currents``
+``imaze``
+Alll
+
+
+
+
+
+
+
+
+
+
 
 ``the field magnets are exicted developing alternate North and South poles``
