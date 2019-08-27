@@ -1,6 +1,5 @@
 # BOTTLE CAPPING MACHINE
-Inserting Image
-image::https://www.google.com/search?safe=active&hl=en&tbm=isch&source=hp&ei=kJdkXZaTBYzSvASlk6fwAg&q=bottle+capping&oq=&gs_l=mobile-gws-wiz-img.1.2.35i39l5.0.0..2176...1.0..0.0.0.......0...........5.NBgI9Ad36z0#imgrc=R6cMsfN3h3w-HM[Bottle Capping Machine]
+
 ## WORKING PRINCIPLE
 `` IT WORKS ON PRINCIPLE OF DC MOTOR``
 
