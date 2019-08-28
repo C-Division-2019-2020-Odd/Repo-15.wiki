@@ -7,12 +7,19 @@ Capping machines are used to secure caps onto bottles and drums. There are three
 Rate and cap type are important specifications to consider when selecting capping machines. The rate is the number of pieces per minute that the capper produces. Cap types include:
 
 •child-resistant closures
+
 •cork caps
+
 •crimp flutes
+
 •press-on closures
+
 •screw caps
+
 •tamper-proof seals
+
 •tear-off caps
+
 Child-resistant closures (or caps) have a mechanism that makes it difficult for a child to open. Pharmaceutical container caps are an example.
 
 Cork caps use the lightweight elastic outer bar of the cork oak, especially for bottle closures.
