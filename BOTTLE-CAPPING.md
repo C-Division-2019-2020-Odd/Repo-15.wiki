@@ -1,5 +1,5 @@
 # BOTTLE CAPPING MACHINE
-
+![](https://img.directindustry.com/images_di/photo-g/97889-11336152.jpg)
 ## INTRODUCTION:
 Capping machines are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic. Manual capping machines aid in the setting or holding of products. Operators are responsible for most controls and activities. Semi-automatic capping machines allow a single operator to perform routine activities quickly and accurately. These cappers help with both placement and packaging. Automatic capping machines perform activities without operator intervention. In fully-automatic applications, operator involvement is limited to the replenishment of packaging components.
 
@@ -45,7 +45,7 @@ In terms of features, cappers that are aseptic or sanitary are easy to clean and
 ## WORKING PRINCIPLE
 
 It works on the principle of DC motor.
-
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSFaFdiGCaiy3PDnbBE2br3hVzeQD93uyzNdXfIzRG1ugtDmusA)
 A DC motor is an electrical machine which converts electrical energy into mechanical energy. 
 
 The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. 
@@ -53,9 +53,11 @@ The working of DC motor is based on the principle that when a current carrying c
 The direction of the mechanical force is given by Fleming’s Left-hand Rule and its magnitude is given by F = BIL Newton.
 
 ## WORKING OF DC MOTOR  
+![](https://4.bp.blogspot.com/-JGGYnzhazBs/VKYw5lsGlfI/AAAAAAAABCI/ebTZr0yJnhc/s1600/Direct_Current_Electrical_Motor_Model(_DC_Motor_)_50_degree_split_ring.gif)
 
 The DC motor is the device which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.
 
-## FLEMING LEFT HAND RULE:         
+## FLEMING LEFT HAND RULE:
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQylrnpcMMz8hh_-ZpkUVJ8OrLGrqUqh3Xy3E9c6PPgKE6KqJbP)         
 If the thumb, middle finger and the index finger of the left hand are displaced from each other by an angle of 90°, the middle finger represents the direction of the magnetic field. The index finger represents the direction of the current, and the thumb shows the direction of forces acting on the conductor.
 
