@@ -45,17 +45,13 @@ The working of DC motor is based on the principle that when a current carrying c
 
 The direction of the mechanical force is given by Fleming’s Left-hand Rule and its magnitude is given by F = BIL Newton.
 
-## WORKING OF DC MOTOR
+## WORKING OF DC MOTOR  
 
-``Consider apart of a multipolar DC motor as shown in the figure below.When the terminals of the motor are conneted to an external source of DC supply.``
-`` the armature conductors carry currents``
-``imaze``
-``All conductors under North-pole carry currents in one direction while all conductors under South-pole carry currents  in the opposite direction``
-`` since each armature conductor is carrying current and is placed in yhe magnetic field ,a mechanical force act on it the field magnets are exicted developing alternate North and South poles``
-`` on applying Fleming's right hand rule , it is clear that force on each conductor is tending to rotate the armature in the anticlockwise direction.all these forces add together to produce a driving atoque which sets the armature rotates.``
+The DC motor is the device which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.
 
-`` When conductor moves from one side of a brush to the other,the current in that conductor is reversed . At the same time, it comes under the influence of the nextpole which is of opposite polarity.
-``Consequently, the direction of the force on the conductor remains the same.``
-`` It should be noted that the function of a commutator in the motor is the same as in a generator.By reversing current in each conductor   as it asses form one pole to another , it helps to develop a continous and unidirectional torque ``
-
+## FLEMING LEFT HAND RULE:
+ Inserting Image
+          https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQylrnpcMMz8hh_-ZpkUVJ8OrLGrqUqh3Xy3E9c6PPgKE6KqJbP  
+Fleming Left Hand Rule
+If the thumb, middle finger and the index finger of the left hand are displaced from each other by an angle of 90°, the middle finger represents the direction of the magnetic field. The index finger represents the direction of the current, and the thumb shows the direction of forces acting on the conductor.
 
