@@ -56,10 +56,12 @@ The direction of the mechanical force is given by Fleming’s Left-hand Rule and
 ![](https://4.bp.blogspot.com/-JGGYnzhazBs/VKYw5lsGlfI/AAAAAAAABCI/ebTZr0yJnhc/s1600/Direct_Current_Electrical_Motor_Model(_DC_Motor_)_50_degree_split_ring.gif)
 
 The DC motor is the device which converts the direct current into the mechanical work. It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.Before understanding the working of DC motor first, we have to know about their construction. The armature and stator are the two main parts of the DC motor. The armature is the rotating part, and the stator is their stationary part. The armature coil is connected to the DC supply.
-
-The armature coil consists the commutators and brushes. The commutators convert the AC induces in the armature into DC and brushes transfer the current from rotating part of the motor to the stationary external load. The armature is placed between the north and south pole of the permanent or electromagnet
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRtg47seQRdUNx-ywOFPXpUHns7BEtiG3Jd4zEaUHOqbxevN33G)
+The armature coil consists the commutators and brushes. The commutators convert the AC induces in the armature into DC and brushes transfer the current from rotating part of the motor to the stationary external load. The armature is placed between the north and south pole of the permanent or electromagnet.
 
 ## FLEMING LEFT HAND RULE:
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQylrnpcMMz8hh_-ZpkUVJ8OrLGrqUqh3Xy3E9c6PPgKE6KqJbP)         
 If the thumb, middle finger and the index finger of the left hand are displaced from each other by an angle of 90°, the middle finger represents the direction of the magnetic field. The index finger represents the direction of the current, and the thumb shows the direction of forces acting on the conductor.
 
+## CONCLUSION:
+With this automatic filling,one can save his time and ensure speed and easy filling process to ensure efficient filling of liquids into bottle without wastage.
