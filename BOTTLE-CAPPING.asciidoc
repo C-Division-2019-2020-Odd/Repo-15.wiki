@@ -36,6 +36,7 @@ In terms of features, cappers that are aseptic or sanitary are easy to clean and
 ## WORKING PRINCIPLE
 
 `` IT WORKS ON PRINCIPLE OF DC MOTOR``
+
 A DC motor is an electrical machine which converts electrical energy into mechanical energy. 
 
 The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. 
