@@ -1,4 +1,4 @@
-# lingaraj
+# Lingaraj
 |C1|C2|
 |--|--|
 |Day|3|
