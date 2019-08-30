@@ -4,9 +4,7 @@
 `` Because of the demanding need of the coutomers towards hygiene of Pann making ,a restaurant in hubbali is keen at having their own Paan making machine.The machine should sense the betel leaf, add at least two ingredients,fold,pierceee a tooth pick and indicate the process copletion``
 
 ## Objectives
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| sl.no | Objectives |
+| ---|---|
+| 01 | o |
 
