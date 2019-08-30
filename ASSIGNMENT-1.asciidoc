@@ -8,6 +8,6 @@
 |Sl no.|Objectives|
 |------|----------|
 |1|It should be portable|
-|02|Size of Machine|
+|2|Size of Machine|
 |3|To start a paan|
 |4|Battery backup|
