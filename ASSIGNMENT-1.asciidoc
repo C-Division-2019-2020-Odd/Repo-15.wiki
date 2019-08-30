@@ -5,9 +5,8 @@
 
 ## Objectives
 
-| sl no| objectives |
-|----- |------------|
-|DC MOTOR|Anti-Rotation Mat |
-|Direct Plug-in Power Cord|Chuck|
-|Push-to-Start |ES Bottle Capper|
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
