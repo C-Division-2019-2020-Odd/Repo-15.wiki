@@ -5,7 +5,7 @@
 ![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg)
 
 ## 2. SEMIAUTOMATIC
-
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQKqfnQCau1B53SMok_MQsq2ZrABOyEKYK-M3EKMEYqynQRIY35)
 #COMPONENTS USED
 
 |ELECTRICAL|MECHANICAL|WORKING PRINCIPLE IDENTIFIED IN ELECTRICAL|WORKING PRINCIPLE IDENTIFIED IN MECHANICAL|
