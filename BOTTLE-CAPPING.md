@@ -5,6 +5,7 @@
 ![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg)
 
 ## 2. SEMIAUTOMATIC
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSM6V4MkQ_i3PHIY_NHyJSNG-KW4B5jKHJkeSma_jcafm6PS_tQ)
 
 #COMPONENTS USED
 
