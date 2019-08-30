@@ -32,7 +32,7 @@
 
 ``imaze``
  
-``OBSERVATION  IN LOCAL MARKET , OR ANY ONLINE MARKET``
+## OBSERVATION  IN LOCAL MARKET , OR ANY ONLINE MARKET
 `` stain less steel screw driver cum bottle capping machine price is around Rs 3990``
 
 ``imaze``
@@ -42,6 +42,6 @@
 
 ## Estimation cost of solution is Rs2500
 
-##Reference
+## Reference
 
 
