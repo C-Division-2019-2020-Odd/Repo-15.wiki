@@ -3,9 +3,10 @@
 
 ## 1. AUTOMATIC 
 ![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg)
-
+[1]
 ## 2. SEMIAUTOMATIC
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQKqfnQCau1B53SMok_MQsq2ZrABOyEKYK-M3EKMEYqynQRIY35)
+[2]
 #COMPONENTS USED
 
 |ELECTRICAL|MECHANICAL|WORKING PRINCIPLE IDENTIFIED IN ELECTRICAL|WORKING PRINCIPLE IDENTIFIED IN MECHANICAL|
@@ -36,12 +37,19 @@
 `` stain less steel screw driver cum bottle capping machine price is around Rs 3990``
 
 ![](https://m.media-amazon.com/images/I/41tdXJTZEBL._AC_UY218_.jpg)
+[3]
 
 `` manual stainless steal vial flip of caps hand sealing machine``
 ![](https://m.media-amazon.com/images/I/51YsQnvCHaL._AC_UY218_.jpg)
-
+[4]
 ## Estimation cost of solution is Rs2500
 
 ## Reference
 
+1)![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg
 
+2)![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQKqfnQCau1B53SMok_MQsq2ZrABOyEKYK-M3EKMEYqynQRIY35)
+
+3)![](https://m.media-amazon.com/images/I/41tdXJTZEBL._AC_UY218_.jpg)
+
+4)![](https://m.media-amazon.com/images/I/51YsQnvCHaL._AC_UY218_.jpg)
