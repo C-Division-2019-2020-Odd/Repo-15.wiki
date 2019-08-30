@@ -26,10 +26,11 @@ Rank the objectives in order of decreasing value of importance and the list is
 ## PROBLEM DEFINATION VESSION 1.1 :
 The paan should be small size, and it should store paan, it should be portable one with good battery backup.
 
-IDENTIFY CONSTRAINTS
+## IDENTIFY CONSTRAINTS
+
 1. Size should be of 1ft*1t*1ft
-2.There should be 4 compartments
-3.The amount should not exceed Rs 4000.
+2. There should be 4 compartments
+3. The amount should not exceed Rs 4000.
 
 ## PROBLEM DEFINATION VERSION 1.2:
 The size of paan making machine should be 1ft*1ft81ft. There should be 4 compartments, the amount should not exceed Rs 4000.
