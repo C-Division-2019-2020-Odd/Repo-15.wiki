@@ -2,8 +2,7 @@
 ## THE SOLUTION TO BOTTLE CAPPING MACHINE ARE OF TWO TYPES:
 
 ## 1. AUTOMATIC 
-
-https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg
+![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg)
 
 ## 2. SEMIAUTOMATIC
 
