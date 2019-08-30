@@ -5,7 +5,6 @@
 ![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg)
 
 ## 2. SEMIAUTOMATIC
- ![](https://www.google.com/search?safe=active&tbm=isch&source=hp&ei=L1BpXbbGI5PWz7sPodqbmAw&q=semi+automatic+bottle+capping+machine&oq=semi+automatic+bottle+capping+machine&gs_l=mobile-gws-wiz-img.3...3162.1109220..1109739...1.0..1.2317.16005.0j15j5j1j0j2j1j3j1j2......0....1.......5..35i39j0i30j0i13i30j0i8i30j30i10.txU_qqj6Cbc#imgrc=RaLcKTRaSVTlhM%3A)
 
 #COMPONENTS USED
 
@@ -16,3 +15,6 @@
 |Push-to-Start |ES Bottle Capper|IT IS CONNECTED TO THE MAIN SOURCE| IT CAPS THE BOTTLE|
 
 ``AUTOMATIC``
+`` It is an automatic screw capping machine that mounts to an existing conveyor, and accommodates bottles from 0.5 - 12 inches wide.The Auto-Mate™ automatic cap tightener features It displays real time production information, including the number of caps it has tightened and the production rate in bottles per minute. All program adjustments are at your fingertips to provide you with complete control over the capping machine. Capping programs can be saved and stored for future use.``
+
+``As when electricty is applied to it starts automatically , after placing bottle near to it ,it``
