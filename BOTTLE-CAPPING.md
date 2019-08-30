@@ -7,5 +7,5 @@
 
 #COMPONENTS USED
 
-|SLNO.| |ELECTRONICS| |MECHANICAL|
-|'''''''''''''''''''''''''''''''''''|
+| SLNO | | ELECRICAL | | MECHANICAL |
+| ---- | |---------- | |----------- |
