@@ -5,7 +5,7 @@
 ![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg)
 
 ## 2. SEMIAUTOMATIC
- ![](https://www.google.com/search?safe=active&tbm=isch&source=hp&ei=L1BpXbbGI5PWz7sPodqbmAw&q=semi+automatic+bottle+capping+machine&oq=semi+automatic+bottle+capping+machine&gs_l=mobile-gws-wiz-img.3...3162.1109220..1109739...1.0..1.2317.16005.0j15j5j1j0j2j1j3j1j2......0....1.......5..35i39j0i30j0i13i30j0i8i30j30i10.txU_qqj6Cbc#imgrc=519xnMIn2LqNXM%3A)
+ ![](https://www.google.com/search?safe=active&tbm=isch&source=hp&ei=L1BpXbbGI5PWz7sPodqbmAw&q=semi+automatic+bottle+capping+machine&oq=semi+automatic+bottle+capping+machine&gs_l=mobile-gws-wiz-img.3...3162.1109220..1109739...1.0..1.2317.16005.0j15j5j1j0j2j1j3j1j2......0....1.......5..35i39j0i30j0i13i30j0i8i30j30i10.txU_qqj6Cbc#imgrc=RaLcKTRaSVTlhM%3A)
 
 #COMPONENTS USED
 
