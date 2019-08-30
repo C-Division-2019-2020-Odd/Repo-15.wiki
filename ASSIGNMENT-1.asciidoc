@@ -4,10 +4,17 @@
 `` Because of the demanding need of the coutomers towards hygiene of Pann making ,a restaurant in hubbali is keen at having their own Paan making machine.The machine should sense the betel leaf, add at least two ingredients,fold,pierceee a tooth pick and indicate the process copletion``
 
 ## Objectives
-
+1. it should be portable
+2. Size of machine Should be small
+3. To store a paan
+4. Battery back up
 
 ## Priortize the identified design obbjectives
-
+objectives           portable    size is small    store paan    battery backup   Total   Prriority
+Portable             ****           1                0              0               1       3
+Size should be small  1             ****              1              1              3       1
+Store paan             1             0                 ***           1               2      2
+Battery back up        0             0                 1             ***             1      3
 
 
 
@@ -16,8 +23,24 @@ Rank the objectives in order of decreasing value of importance and the list is
 2.Store paan
 3.Portable& battery back up
 
-Problem defination :
-The paan should be small size, and it should store paan, it should be portable one with good battery backup
+## PROBLEM DEFINATION VESSION 1.1 :
+The paan should be small size, and it should store paan, it should be portable one with good battery backup.
+
+IDENTIFY CONSTRAINTS
+1. Size should be of 1ft*1t*1ft
+2.There should be 4 compartments
+3.The amount should not exceed Rs 4000.
+
+## PROBLEM DEFINATION VERSION 1.2:
+The size of paan making machine should be 1ft*1ft81ft. There should be 4 compartments, the amount should not exceed Rs 4000.
+
+## Establish the Function
+1. It should alert user by making beep sound.
+2. It should mix 2-3 ingreidents in a paan automatically
+3. After making paan it should automatically pierce toothpick to it
+
+## PROBLEM DEFINATION 1.3
+The paan making machine should make alert user by making beep sound it should mix 2-3 ingredients automatically in a paan , after making paan it should automatically pierece tootpick yo it. 
 
 
 
