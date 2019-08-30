@@ -2,3 +2,12 @@
 
 ## PAAN MAKING MACHINE
 `` Because of the demanding need of the coutomers towards hygiene of Pann making ,a restaurant in hubbali is keen at having their own Paan making machine.The machine should sense the betel leaf, add at least two ingredients,fold,pierceee a tooth pick and indicate the process copletion``
+
+## OBJECTIVES
+
+|Sl no.|Objectives|
+|------|----------|
+|1|It should be portable|
+|02|Size of Machine|
+|3|To start a paan|
+|4|Battery backup|
