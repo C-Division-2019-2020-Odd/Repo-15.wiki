@@ -35,7 +35,7 @@
 ``OBSERVATION  IN LOCAL MARKET , OR ANY ONLINE MARKET``
 `` stain less steel screw driver cum bottle capping machine price is around Rs 3990``
 
-``imaze``
+![](https://m.media-amazon.com/images/I/51YsQnvCHaL._AC_UY218_.jpg)
 
 `` manual stainless steal vial flip of caps hand sealing machine``
 ![](https://m.media-amazon.com/images/I/41tdXJTZEBL._AC_UY218_.jpg)
