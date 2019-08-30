@@ -5,19 +5,3 @@
 
 ## Objectives
 
-
-## Priortize the identified design obbjectives
-
-
-
-
-Rank the objectives in order of decreasing value of importance and the list is
-1.Size should be small
-2.Store paan
-3.Portable& battery back up
-
-Problem defination :
-The paan should be small size, and it should store paan, it should be portable one with good battery backup
-
-
-
