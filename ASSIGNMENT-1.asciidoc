@@ -5,3 +5,8 @@
 
 ## Objectives
 
+|C1|C2|
+|--|--|
+|Day|3|
+|Day|4|
+
