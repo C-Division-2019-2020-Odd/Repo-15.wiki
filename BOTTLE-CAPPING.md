@@ -7,8 +7,8 @@
 
 #COMPONENTS USED
 
-|ELECTRICAL|MECHANICAL|
-|----------|----------|
-|DC MOTOR|Anti-Rotation Mat |
-|Direct Plug-in Power Cord|Chuck|
-|Push-to-Start |ES Bottle Capper|
+|ELECTRICAL|MECHANICAL|WORKING PRINCIPLE IDENTIFIED IN ELECTRICAL|WORKING PRINCIPLE IDENTIFIED IN MECHANICAL|
+|----------|----------|------------------------------------------|------------------------------------------|
+|DC MOTOR|Anti-Rotation Mat |COVERTING ELECTRICAL TO MECHANICAL WORK|WHICH PREVENTSFROM WORKING|
+|Direct Plug-in Power Cord|Chuck|LOWERS THE ALTERNATING CURRENT|IT IS IS USED TO HOLD OBJETS|
+|Push-to-Start |ES Bottle Capper|IT IS CONNECTED TO THE MAIN SOURCE| IT CAPS THE BOTTLE|
