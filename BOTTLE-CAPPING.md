@@ -21,10 +21,17 @@
 ``As when electricty is applied to it starts automatically , after placing bottle near to it ,it caps on its own through sensors``
 
 ``•	Up to 5 Bottles Per Minute
+
 •	Calculates and Displays the Production Rate (Bottles/Minute)
+
 •	Counts and Displays the Number of Bottles Capped
+
 •	Saves and Stores Capping Programs for Future Use
+
 •	External Torque Adjustment Dial``
+
+``imaze``
+ 
 
 
 
