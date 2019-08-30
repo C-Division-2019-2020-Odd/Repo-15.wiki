@@ -38,7 +38,7 @@
 ![](https://m.media-amazon.com/images/I/41tdXJTZEBL._AC_UY218_.jpg)
 
 `` manual stainless steal vial flip of caps hand sealing machine``
-``imaze``
+![](https://m.media-amazon.com/images/I/51YsQnvCHaL._AC_UY218_.jpg)
 
 ## Estimation cost of solution is Rs2500
 
