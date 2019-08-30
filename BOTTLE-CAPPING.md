@@ -7,7 +7,8 @@
 
 #COMPONENTS USED
 
-|C1|C2|
-|--|--|
-|Day|3|
-|Day|4|
+|ELECTRICAL|MECHANICAL|
+|----------|----------|
+|DC MOTOR|Anti-Rotation Mat |
+|Direct Plug-in Power Cord|Chuck|
+|Push-to-Start |ES Bottle Capper|
