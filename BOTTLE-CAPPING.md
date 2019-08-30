@@ -48,8 +48,11 @@
 
 1)![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg
 
-2)![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQKqfnQCau1B53SMok_MQsq2ZrABOyEKYK-M3EKMEYqynQRIY35)
+2)![]
+(https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQKqfnQCau1B53SMok_MQsq2ZrABOyEKYK-M3EKMEYqynQRIY35)
 
-3)![](https://m.media-amazon.com/images/I/41tdXJTZEBL._AC_UY218_.jpg)
+3)![]
+(https://m.media-amazon.com/images/I/41tdXJTZEBL._AC_UY218_.jpg)
 
-4)![](https://m.media-amazon.com/images/I/51YsQnvCHaL._AC_UY218_.jpg)
+4)![]
+(https://m.media-amazon.com/images/I/51YsQnvCHaL._AC_UY218_.jpg)
