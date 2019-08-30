@@ -7,5 +7,7 @@
 
 #COMPONENTS USED
 
-| SLNO | | ELECRICAL | | MECHANICAL |
-| ---- | |---------- | |----------- |
+|C1|C2|
+|--|--|
+|Day|3|
+|Day|4|
