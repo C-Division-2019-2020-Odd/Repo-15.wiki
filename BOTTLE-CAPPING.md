@@ -14,7 +14,7 @@
 |Direct Plug-in Power Cord|Chuck|LOWERS THE ALTERNATING CURRENT|IT IS IS USED TO HOLD OBJETS|
 |Push-to-Start |ES Bottle Capper|IT IS CONNECTED TO THE MAIN SOURCE| IT CAPS THE BOTTLE|
 
-``AUTOMATIC``
+``AUTOMATIC BOTTLE CAPPING``
 
 `` It is an automatic screw capping machine that mounts to an existing conveyor, and accommodates bottles from 0.5 - 12 inches wide.The Auto-Mate™ automatic cap tightener features It displays real time production information, including the number of caps it has tightened and the production rate in bottles per minute. All program adjustments are at your fingertips to provide you with complete control over the capping machine. Capping programs can be saved and stored for future use.``
 
@@ -35,10 +35,10 @@
 ``OBSERVATION  IN LOCAL MARKET , OR ANY ONLINE MARKET``
 `` stain less steel screw driver cum bottle capping machine price is around Rs 3990``
 
-![](https://m.media-amazon.com/images/I/51YsQnvCHaL._AC_UY218_.jpg)
+``imaze``
 
 `` manual stainless steal vial flip of caps hand sealing machine``
-![](https://m.media-amazon.com/images/I/41tdXJTZEBL._AC_UY218_.jpg)
+``imaze``
 
 ## Estimation cost of solution is Rs2500
 
