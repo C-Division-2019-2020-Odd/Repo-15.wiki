@@ -1,3 +1,7 @@
-## BOTTLE CAPPING
-# need statement
+# BOTTLE CAPPING
+
+## NEED STATEMENT
+
+Home food outlet prepares soft drink and stores them in plastic .Because of increase in demand,the owner w
+
 
