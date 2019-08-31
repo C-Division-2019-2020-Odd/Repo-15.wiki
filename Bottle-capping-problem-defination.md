@@ -14,26 +14,26 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 ## OBJECTIVES
 
-•Battery backup
+•it should be cheaper
 
-•should have various size of capping
+•it should be portable
 
-•Store bottle caps.
+•easy to use.
 ## Priortize the identified design obbjectives
 
-|OBJECTIVES|battery backup|size of capping small|store bottle caps|total|priority|
+|OBJECTIVES|cheaper|portable|easy to use|total|priority|
 |----|----|----|----|----|----|
-|battery backup|***|1|0|1 |2 |
-|size of capping small|0|***|0|0 |3 |
-|store bottle caps|1|1|***|2 |1 |
+|cheaper|***|1|0|1 |2 |
+|portable|0|***|0|0 |3 |
+|easy to use|1|1|***|2 |1 |
 
 
 ## priority wise list
-1.Store bottle caps
+1.Easy to use
 
-2.Battery backup
+2.Cheaper
 
-3.Size of bottle capping
+3.Portable
 
 
 ## Problem definition
