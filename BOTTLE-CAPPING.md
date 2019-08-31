@@ -31,7 +31,6 @@
 
 •	External Torque Adjustment Dial``
 
-``imaze``
  
 ## OBSERVATION  IN LOCAL MARKET , OR ANY ONLINE MARKET
 `` stain less steel screw driver cum bottle capping machine price is around Rs 3990``
