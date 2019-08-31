@@ -20,9 +20,12 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 
 ## priority wise list
-1:
+1.
+
 2.
+
 3.
+
 4.
 
 ## Problem definition
