@@ -19,5 +19,16 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |store bottle caps|1|1|***| | | |
 
 
+## priority wise list
+1:
+2.
+3.
+4.
+
+## Problem definition
 
 
+
+
+
+## Constraints
