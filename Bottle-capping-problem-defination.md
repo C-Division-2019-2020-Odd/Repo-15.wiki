@@ -4,6 +4,15 @@
 
 Home food outlet prepares soft drink and stores them in plastic .Because of increase in demand,the owner wishes to go to automatic capping.
 
+|QUESTION SUCH AS|ANSWER|OBJECTIVE|FUNCTION|CONSTRAINT|
+|---------------|-------|--------|---------|----------|
+|What should be the size of machine|2ft*4ft*6ft| | | 1| 
+
+
+
+
+
+
 ## OBJECTIVES
 •Battery backup
 
