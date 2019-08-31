@@ -36,15 +36,19 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 
 ## priority wise list
-1.Easy to use
+1.rugged
 
-2.Cheaper
+2.easy to use
 
-3.Portable
+3.reusable
+
+4.cheaper
+
+5.portable
 
 
 ## Problem definition
-Bottle capping machine have good battery backup, Size of bottle capping should be small, storing capacity of caps in bottle capping machine should be more.
+Bottle capping machine should be cheaper ,should be portable it should be easy to use, it be rugged in nature and reusable
 
 ## Constraints
 1.It should cap 5 bottles per minute
@@ -53,12 +57,12 @@ Bottle capping machine have good battery backup, Size of bottle capping should b
 
 3.The cost should not exceed 5000
 
-4.IT should contain more than one type of caps offor bottle capping
+4.IT should contain more than one type of caps for bottle capping
 
 5. The batteryy backup should have capacity of 30V
 
 ## Problem defination
-The botte capping machine should cap 5 bottles per minute,the machine should be in the volume of 2ft*4ft*6ft,and the cost should not exceed 5000
+The botte capping machine should cap 5 bottles per minute,the machine should be in the volume of 2ft*4ft*6ft,and the cost should not exceed 5000 it should contain more than one type of caps for bottle capping battery backup should have capacity of 30V
 
 ## Functions
 
@@ -70,9 +74,9 @@ The botte capping machine should cap 5 bottles per minute,the machine should be 
 
 4. Beep sound after the capping of each bottle
  
-5.indicating by LED light
+5.diplay of time when total bottle were capped.
 
 
 ## Problem defination
 
-The bottle capping machine can sense cap and bottle,it caps automatically and it displays the no. of caped bottle
+The bottle capping machine can sense cap and bottle,it caps automatically and it displays the no. of caped bottle, beep sound after the capping each bottle,displaying time when total bottle were capped
