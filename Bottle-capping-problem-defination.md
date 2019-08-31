@@ -19,13 +19,20 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 •it should be portable
 
 •easy to use.
+ 
+4. the parts are to be rugged
+
+5. Parts must be reusable
+
 ## Priortize the identified design obbjectives
 
-|OBJECTIVES|cheaper|portable|easy to use|total|priority|
-|----|----|----|----|----|----|
-|cheaper|***|1|0|1 |2 |
-|portable|0|***|0|0 |3 |
-|easy to use|1|1|***|2 |1 |
+|OBJECTIVES|cheaper|portable|easy to use|rugged|reusable|total|priority|
+|----|----|----|----|----|----|----|----|
+|cheaper|***|1|0|0|0|1|4|
+|portable|0|***|0|0|0|0|5|
+|easy to use|1|1|***|0|1|3|2|
+|rugged|1|0|1|1|1|4|1|
+|resuable|1|1|0|0|0|2|3|
 
 
 ## priority wise list
@@ -46,6 +53,10 @@ Bottle capping machine have good battery backup, Size of bottle capping should b
 
 3.The cost should not exceed 5000
 
+4.IT should contain more than one type of caps offor bottle capping
+
+5. The batteryy backup should have capacity of 30V
+
 ## Problem defination
 The botte capping machine should cap 5 bottles per minute,the machine should be in the volume of 2ft*4ft*6ft,and the cost should not exceed 5000
 
@@ -56,6 +67,11 @@ The botte capping machine should cap 5 bottles per minute,the machine should be 
 2. It caps automatically
 
 3. diplys no. of capped bottle
+
+4. Beep sound after the capping of each bottle
+ 
+5.indicating by LED light
+
 
 ## Problem defination
 
