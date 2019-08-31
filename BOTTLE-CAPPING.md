@@ -5,6 +5,7 @@
 ## 1. AUTOMATIC 
 ![](https://www.kinexcappers.com/images/automatic-bottle-capping-machine-c.jpg)
 [1]
+
 It has a broad selection of both semi-auto/automatic capping machine in which various capping systems such as servo based, pick n place, snap/press fit, screw, ROPP, Aluminum flip-top, rubber stopper, inner plug etc. Depending on cap type.
 
 ## 2. SEMIAUTOMATIC
