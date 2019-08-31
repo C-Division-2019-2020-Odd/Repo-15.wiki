@@ -9,5 +9,8 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 •should have various size of capping
 
-•Store 
+•Store bottle caps.
+
+
+
 
