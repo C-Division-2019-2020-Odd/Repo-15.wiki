@@ -6,6 +6,8 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 ## OBJECTIVES
 •To make automatic capping
+
 •should have various size of capping
+
 •Store 
 
