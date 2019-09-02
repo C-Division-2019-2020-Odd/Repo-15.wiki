@@ -1,4 +1,4 @@
-##MECHANICAL CLOCK
+# ## ### ##MECHANICAL CLOCK
 ### INTRODUCTION
 The mechanical clock comprises an oscillating mechanism that marks the passing of time, and an escapement that counts its beats. By comparison with astronomical systems for measuring time, the mechanical clock is less accurate, but can be consulted at any time of day or night, even in adverse weather conditions.
 
