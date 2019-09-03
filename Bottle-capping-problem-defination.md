@@ -14,13 +14,13 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 ## OBJECTIVES
 
-•it should be cheaper
+1.It should be cheaper
 
-•it should be portable
+2.It should be portable
 
-•easy to use.
+3.Easy to use.
  
-4. the parts are to be rugged
+4. The parts are to be rugged
 
 5. Parts must be reusable
 
