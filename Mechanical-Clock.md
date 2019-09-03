@@ -14,4 +14,4 @@ The Existing solutions are
 
 ### Analog Clocks
 
-Analog clocks display time with an analog clock face,which consists of a round dial with the numbers 1 to 12,the hours in the day,around the outside.The hours are indicated with an hour hand,which makes two revolutions in a day,while the minutes are indicated by a minute hand,which makes one revolution per hour.In mechanical ciocks 
+Analog clocks display time with an analog clock face,which consists of a round dial with the numbers 1 to 12,the hours in the day,around the outside.The hours are indicated with an hour hand,which makes two revolutions in a day,while the minutes are indicated by a minute hand,which makes one revolution per hour.In mechanical clocks 
