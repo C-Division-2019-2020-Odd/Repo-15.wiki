@@ -48,7 +48,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 
 ## Problem definition
-Bottle capping machine should be cheaper ,should be portable it should be easy to use, it be rugged in nature and reusable
+To design Bottle capping machine parts should be easily available ,should be easily repairable, it should be  resistible for fluctuating current, it be usable household and shops and it should be  portable.
 
 ## Constraints
 1.It should cap 3 bottles per minute
@@ -62,7 +62,7 @@ Bottle capping machine should be cheaper ,should be portable it should be easy t
 5.dispensing liquid quantity must be 250ml 
 
 ## Problem definition
-The bottle capping machine should cap 5 bottles per minute,the machine should be in the volume of 2ft*4ft*6ft,and the cost should not exceed 5000 it should contain more than one type of caps for bottle capping battery backup should have capacity of 30V
+The bottle capping machine should cap 3 bottles per minute,the machine should be in the volume of 2ft*4ft*6ft,and the cost should not exceed 5000 it should contain only one type of cap for bottle capping and dispensing liquid with the quantity of 250ml.
 
 ## Functions
 
@@ -79,4 +79,4 @@ The bottle capping machine should cap 5 bottles per minute,the machine should be
 
 ## Problem definition
 
-The bottle capping machine can sense cap and bottle,it caps automatically and it displays the no. of caped bottle, beep sound after the capping each bottle,displaying time when total bottle were capped
+The bottle capping machine can sense cap and bottle,it caps automatically and it displays the no. of caped bottle, beep sound after the capping each bottle,dispense hygienic liquid into the bottle.
