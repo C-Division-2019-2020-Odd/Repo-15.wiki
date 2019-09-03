@@ -7,11 +7,12 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |QUESTION SUCH AS|ANSWER|OBJECTIVE|FUNCTION|CONSTRAINT|
 |---------------|-------|--------|---------|----------|
 |What should be the size of machine|2ft*4ft*6ft| | | Yes| 
-|Weather The body must consit of metal or fiber|Fiber| | |Yes|
-|weather it should contain battery backup|no|Yes| | |
-|Weather it should display the total no. of capped bottle|It should display| |Yes| |
-|Weather it shoould be automatic or manual|automatic| |Yes| |
-
+|Whether The body must consit of metal or fiber|Fiber| | |Yes|
+|whether it should contain battery backup|no|Yes| | |
+|Whether it should display the total no. of capped bottle|It should display| |Yes| |
+|Whether it should be automatic or manual|automatic| |Yes| |
+|Whether it should be portable|Yes|Yes| | |
+|
 ## OBJECTIVES
 
 1.It  should  be usable in households and  as  well as in shops  
