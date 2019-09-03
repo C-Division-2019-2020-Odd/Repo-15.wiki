@@ -10,5 +10,6 @@ The first tower clocks were actuated by cogwheels pulled by a weight, whose forc
 
 ## Existing Solutions
 
+The Existing solutions are
 
-
+### Analog Clocks
