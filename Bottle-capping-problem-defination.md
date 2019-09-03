@@ -8,9 +8,9 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |---------------|-------|--------|---------|----------|
 |What should be the size of machine|2ft*4ft*6ft| | | Yes| 
 |Weather The body must consit of metal or fiber|Fiber| | |Yes|
-|weather it should contain battery backup|Long life battery|YES| | |
-|Weather it should display the total no. of capped bottle|It should display| |yes| |
-|Weather it shoould be automatic or manual|automatic| |yes| |
+|weather it should contain battery backup|Long life battery|Yes| | |
+|Weather it should display the total no. of capped bottle|It should display| |Yes| |
+|Weather it shoould be automatic or manual|automatic| |Yes| |
 
 ## OBJECTIVES
 
