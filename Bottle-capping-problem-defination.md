@@ -12,38 +12,38 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |Whether it should display the total no. of capped bottle|It should display| |Yes| |
 |Whether it should be automatic or manual|automatic| |Yes| |
 |Whether it should be portable|Yes|Yes| | |
-|
+|Whether the capping must be sealed or unsealed|Sealed|Yes| | | 
 ## OBJECTIVES
 
-1.It  should  be usable in households and  as  well as in shops  
+1.There should be accurate capping 
 
 2.It should be portable
 
-3.It should be easily repaired.
+3.Maintenance of the machine should be less
  
-4. parts must be easily available
+4. Easy to carry 
 
 5. It should resist the  fluctuating current
 
 ## Prioritize the identified design objectives
 
-|OBJECTIVES|Household and Shop|Portable|Repairable|Availability|Resist|Total|priority|
+|OBJECTIVES|Accurate capping|Portable|Maintenance|Easy to carry|Resist|Total|priority|
 |----|----|----|----|----|----|----|----|
-|Household and Shop|***|1|0|0|0|1|4|
+|Accurate capping|***|1|0|0|0|1|4|
 |Portable|0|***|0|0|0|0|5|
-|Repairable|1|1|***|0|1|3|2|
-|Availability|1|0|1|1|1|4|1|
+|Maintenance|1|1|***|0|1|3|2|
+|Easy to carry|1|0|1|1|1|4|1|
 |Resist|1|1|0|0|0|2|3|
 
 
 ## priority wise list
-1.Availability
+1.Easy to carry
 
-2.Repair
+2.Maintainance
 
 3.Resist
 
-4.Household and Shop
+4.Accurate capping
 
 5.Portable
 
