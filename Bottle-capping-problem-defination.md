@@ -36,15 +36,15 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 
 ## priority wise list
-1.rugged
+1.Availability
 
-2.easy to use
+2.Repair
 
-3.reusable
+3.Resist
 
-4.cheaper
+4.Household and Shop
 
-5.portable
+5.Portable
 
 
 ## Problem definition
