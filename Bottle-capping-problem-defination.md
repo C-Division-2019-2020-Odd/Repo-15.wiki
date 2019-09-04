@@ -12,7 +12,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |Whether it should display the total no. of capped bottle|It should display| |Yes| |
 |Whether it should be automatic or manual|automatic| |Yes| |
 |Whether it should be portable|Yes|Yes| | |
-|Whether the capping must be sealed or unsealed|Sealed|Yes| | | 
+|Whether the capping must be sealed or unsealed|Unsealed|Yes| | | 
 ## OBJECTIVES
 
 1.There should be accurate capping 
