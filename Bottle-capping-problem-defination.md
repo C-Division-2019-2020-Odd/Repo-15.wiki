@@ -75,7 +75,7 @@ The bottle capping machine should cap 3 bottles per minute,the machine should be
 
 4. Beep sound after the capping of each bottle
  
-5.dispense hygienic liquid into bottle
+5.dispense hygienic water into bottle
 
 
 ## Problem definition
