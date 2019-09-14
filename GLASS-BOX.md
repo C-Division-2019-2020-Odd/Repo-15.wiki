@@ -14,7 +14,17 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 
 
-
+## USER AND MACHINE INTERACTION
+User machine interaction
+|USER ACTIONS |MACHINE ACTIONS|
+|--------|--------|
+|1.Placing cbottle| stores the botte|
+|3.Bottle caps are also placed by horizontal plane |4.The machine stores the bottle caps|
+|5.Suppling eletricity |6.Sensing the bottle placed|
+| |7. bottle caps are released|
+| |8.Caps are  placed on the bottle by the machine|
+| |9.The chucks rotate the bottle caps|
+*** 	10.The machine indicates the end of the process through a buzzer
 
 
 
