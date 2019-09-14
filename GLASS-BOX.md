@@ -21,6 +21,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 ##  FUNCTIONS OF THE SYSTEM
 |1 |5 |
+|--|--|
 |2 |6 | 
 |3 |7 |
 |4 |8 |
