@@ -3,10 +3,10 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 ## LIST THE INPUTS,OUTPUTSOF THE SYSTEM AND REPRESENT BLACK BOX MODEL
 |INPUT|OUTPUT|
 |--|--|
-|1.|  |
-|2. | |
-|3.| |
-|4.| |
+|1.Electrical energy|Mechanical energy  |
+|2.Data |Displaying number of capped bottles |
+|3.Materials|Helps for capping the bottle |
+
  
 
 ## BLACK BOX MODEL
