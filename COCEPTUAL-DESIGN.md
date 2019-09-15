@@ -10,7 +10,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
  
 
 ## BLACK BOX MODEL
-![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/15685415491258938273186682514457.jpg)
+
 
 
 
