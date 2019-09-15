@@ -56,4 +56,4 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |4.Dispensing Hygenic water|Quantanary Mechanism |By pumb and plumbing mechanism| |
 
 #Conceptual Design
-![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/IMG20190915125620.jpg) 
+1) ![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/IMG20190915125620.jpg) 
