@@ -62,4 +62,4 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 2)![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/15685349902817226545942614252571.jpg)
 
-3)![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/15685351358235473028107732454630.jpg)
+3)![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/15685355816426518490886885072229.jpg)
