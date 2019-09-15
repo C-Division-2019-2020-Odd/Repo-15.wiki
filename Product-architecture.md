@@ -10,6 +10,6 @@
 
 || MANUAL| MECHANISM| AUTOMATIC|
 |--|--|--|--|
-|Material| | | |
-|Power| | | |
-|Data| | | |
+|Material| 1 | 0 | 0 |
+|Power| 0 | 1 | 1 |
+|Data| 0 |  1 | 1 |
