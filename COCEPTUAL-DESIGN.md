@@ -55,7 +55,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |3.Alert after capping of each bottle |By using LED |By Beep sound |By beep sound | 
 |4.Dispensing Hygenic water|Quantanary Mechanism |By pumb and plumbing mechanism|By pipeline |
 
-#Conceptual Design
+# ALTERNATE DESIGNS
 
 1)![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/IMG20190915125620.jpg) 
 
