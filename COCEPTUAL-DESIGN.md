@@ -28,7 +28,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 
 
-##  FUNCTIONS OF THE SYSTEM
+##  FUNCTIONAL DECOMPOSITION
 
 |1.Electrical Energy|5.Inserting bottles |
 |--|--|
