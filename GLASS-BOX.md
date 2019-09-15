@@ -49,7 +49,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 ## MORPHOLOGICAL CHART
 
-|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|FUNCTION|MEAN 1|MEAN 2|MEAN 3|
 |---|---|---|---|---|
 |1.Sense cap and bottle| by Sensor| | | |
 |2.Caps automatically|By sensor | | | |
