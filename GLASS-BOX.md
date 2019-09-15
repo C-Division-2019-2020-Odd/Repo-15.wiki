@@ -33,9 +33,8 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |1.Electrical Energy|5.Inserting bottles |
 |--|--|
 |2.Mechanical energy|6.Beep sound after the bottle capped | 
-|3.Storing of caps|7 .Capping bottle|
-|4.Displaying capped bottles |8.Showing led blink during water filling process |
-|Storing bottle| |
+|3.Storing of caps|7 .Capping bottle| |8.Showing led blink during water filling process |
+| |
 
 ## FUNCTION TREE 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/Screenshot_2019-09-15-10-18-18-25.png)
