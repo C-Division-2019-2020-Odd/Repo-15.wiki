@@ -4,7 +4,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |INPUT|OUTPUT|
 |--|--|
 |1.Electrical energy|Mechanical energy  |
-|2.Data |LED blink during the water filling process |
+|2.Data |Display total number of capped bottles |
 |3.Materials|Bottle and Caps |
 
  
