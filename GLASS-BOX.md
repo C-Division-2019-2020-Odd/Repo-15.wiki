@@ -29,11 +29,12 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 
 ##  FUNCTIONS OF THE SYSTEM
+
 |1.Electrical Energy|5.Inserting bottles |
 |--|--|
 |2.Mechanical energy|6.Beep sound after the bottle capped | 
 |3.Storing of caps|7 .Capping bottle|
-|4.Displaying capped bottles |8.Showing led blink after finishing |
+|4.Displaying capped bottles |8.Showing led blink during water filling process |
 |Storing bottle| |
 
 ## FUNCTION TREE 
