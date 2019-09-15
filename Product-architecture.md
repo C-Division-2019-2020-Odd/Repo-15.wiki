@@ -13,4 +13,3 @@
 |Material| | | |
 |Power| | | |
 |Data| | | |
-|Spatial|  | | |
