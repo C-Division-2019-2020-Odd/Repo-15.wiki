@@ -54,4 +54,4 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |1.Sense cap and bottle| By Sensor| | | 
 |2.Caps automatically| DC motor | | | 
 |3.Beep sound after capping of each botel |By using LED |Beep sound | | 
-|4.Dispensing Hygenic water|By water pipe line |small storage unit | | 
+|4.Dispensing Hygenic water|Quantanary Mechanism |small storage unit | | 
