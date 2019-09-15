@@ -50,7 +50,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|
 |---|---|---|---|
-|1.Sense cap and bottle| By Sensor| | | 
+|1.Sense cap and bottle| By Sensor|By Sensor| | 
 |2.Caps automatically| DC motor,and Spring Mechanism | DC motor, Trigger and Spring Mechanism | | 
 |3.Beep sound after capping of each bottle |By using LED |Beep sound | | 
 |4.Dispensing Hygenic water|Quantanary Mechanism |small storage unit | | 
