@@ -33,7 +33,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 
 
 ## GLASS BOX
-![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/Bottle%20capping%20.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/Screenshot_2019-09-16-23-59-59-05.png)
 
 
 ## MORPHOLOGICAL CHART
