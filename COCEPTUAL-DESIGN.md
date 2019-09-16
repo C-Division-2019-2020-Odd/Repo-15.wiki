@@ -4,7 +4,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |INPUT|OUTPUT|
 |--|--|
 |Electricty|Mechanical work done |
-|Sending caps |Counting number of capped bottles|
+|Capping bottles |LED blink |
 |Materials|Capped bottle |
 
  
