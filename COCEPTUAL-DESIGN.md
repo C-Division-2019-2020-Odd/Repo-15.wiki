@@ -3,9 +3,8 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 ## LIST THE INPUTS,OUTPUTSOF THE SYSTEM AND REPRESENT BLACK BOX MODEL
 |INPUT|OUTPUT|
 |--|--|
-|1.Electrical energy|Mechanical energy  |
-|2.Data |LED blink during process of water filling |
-|3.Materials|Bottle and Caps |
+|Electricty|Mechanical work done |
+|3.Materials|Capped bottle |
 
  
 
@@ -43,7 +42,7 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |1.Sense cap and bottle| By Sensor|By Sensor and Hydraulic Suspension mechanism|By Sensor| 
 |2.Caps automatically| DC motor,and Spring Mechanism |By DC motor , Trigger and spring mechanism|By Slider| 
 |3.Alert after capping of each bottle |By using LED |By Beep sound |By beep sound | 
-|4.Dispensing Hygenic water|Quantanary Mechanism |By pumb and plumbing mechanism|By pipeline |
+
 
 # ALTERNATE DESIGNS
 
