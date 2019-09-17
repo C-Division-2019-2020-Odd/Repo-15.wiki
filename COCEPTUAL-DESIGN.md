@@ -4,13 +4,13 @@ Home food outlet prepares soft drink and stores them in plastic .Because of incr
 |INPUT|OUTPUT|
 |--|--|
 |Electricty|Mechanical work done |
-|Data |LED blink and beep sound |
+|Data |Showing total number of capped bottles|
 |Materials|Capped bottle |
 
  
 
 ## BLACK BOX MODEL
-![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/15685415491258938273186682514457.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/IMG_20190917_072628.jpg)
 
 
 
