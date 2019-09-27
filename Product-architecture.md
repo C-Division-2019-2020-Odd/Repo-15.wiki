@@ -22,6 +22,7 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |- Score| |7 |0 |5 |
 |Total| | 35|0 | 32|
 
+The final design is Design 1
 ## Justification
 | Design Idea No. | Objective  |Score given  | Justification |
 |----------------|-----------|-------------|-------------|
