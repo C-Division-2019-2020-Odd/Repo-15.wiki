@@ -18,9 +18,9 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |Maintenance|5|++|Datum |+ |
 |Cost|6| +|Datum |- |
 |Safety|9| ++|Datum |+ |
-|+ Score| | | | |
-|- Score| | | | |
-|Total| | | | |
+|+ Score| |42 |0 |36 |
+|- Score| |7 |0 |6 |
+|Total| | 35|0 | 30|
 
 
 
