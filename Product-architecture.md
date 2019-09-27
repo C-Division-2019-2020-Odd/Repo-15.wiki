@@ -42,11 +42,11 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 
 | Design Idea No. | Objective  |Score given  | Justification |
 |----------------|-----------|-------------|-------------|
-|2 | Accurate Capping| +|It has Clamps Near capping and rubber grip at the base |
-|2 | Portable|  ++| As it is easy to carry and it is not fixed|
-|2 | Maintenance| -|As it has complicated materials |
-|2| Cost | +|As it needs more materials |
-|2|Safety|+ | Compare to design 2 it sensible |
+|3 | Accurate Capping| +|It has Clamps Near capping and rubber grip at the base |
+|3 | Portable|  ++| As it is easy to carry and it is not fixed|
+|3 | Maintenance| -|As it has complicated materials |
+|3| Cost | +|As it needs more materials |
+|3|Safety|+ | Compare to design 2 materials used are safe  |
 
 
 
