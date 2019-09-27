@@ -22,7 +22,14 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |- Score| |7 |0 |6 |
 |Total| | 35|0 | 30|
 
-
+## Justification
+| Design Idea No. | Objective  |Score given  | Justification |
+|----------------|-----------|-------------|-------------|
+|1 | Accurate Capping| + | In Design 1 Dc motor which is connected to ir Sensor |
+|1 | Portable|-|In Design one Machine is fixed |
+|1 | Maintenance|++|As the whole parts are very standard  which is automatically|
+|1 | Cost |+|As it Need more material |
+|1 |Safety|++|Because it is automatic |
 
 
 # SUB FUNCTION
