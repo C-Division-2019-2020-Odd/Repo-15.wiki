@@ -1,6 +1,8 @@
 # PUGH CHART
 ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
-|OBJECTIVES|WEIGHTAGE|
+
+
+| OBJECTIVES | WEIGHTAGE |
 |----------|---------|
 |Accurate capping|8|
 |Portable|7|
