@@ -15,12 +15,12 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |-----------|------------|-------------|-----------------|---------------|
 | Accurate Capping |8 |+ |Datum |+ |
 |Portable |7| -|Datum | ++|
-|Maintenance|5|++|Datum |+ |
-|Cost|6| +|Datum |- |
+|Maintenance|5|++|Datum |- |
+|Cost|6| +|Datum |+ |
 |Safety|9| ++|Datum |+ |
-|+ Score| |42 |0 |36 |
-|- Score| |7 |0 |6 |
-|Total| | 35|0 | 30|
+|+ Score| |42 |0 |37 |
+|- Score| |7 |0 |5 |
+|Total| | 35|0 | 32|
 
 ## Justification
 | Design Idea No. | Objective  |Score given  | Justification |
@@ -42,11 +42,11 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 
 | Design Idea No. | Objective  |Score given  | Justification |
 |----------------|-----------|-------------|-------------|
-|2 | Accurate Capping| 0| |
-|2 | Portable|  0| |
-|2 | Maintenance|  0||
-|2| Cost | 0| |
-|2|Safety|0 | |
+|2 | Accurate Capping| +|It has Clamps Near capping and rubber grip at the base |
+|2 | Portable|  ++| As it is easy to carry and it is not fixed|
+|2 | Maintenance| -|As it has complicated materials |
+|2| Cost | +|As it needs more materials |
+|2|Safety|+ | Compare to design 2 it sensible |
 
 
 
