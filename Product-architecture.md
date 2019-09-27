@@ -9,7 +9,7 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |Maintenance|5|
 |Cost|6|
 |Safety|9|
-
+## PUHG CHART
 
 | OBJECTIVES | WEIGHTAGE | DESIGN IDEA 1 |  DESIGN IDEA 2 | DESIGN IDEA 3 |
 |-----------|------------|-------------|-----------------|---------------|
@@ -18,6 +18,9 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |Maintenance|5| | | |
 |Cost|6| | | |
 |Safety|9| | | |
+|+ Score| | | | |
+|- Score| | | | |
+|Total| | | | |
 
 
 
