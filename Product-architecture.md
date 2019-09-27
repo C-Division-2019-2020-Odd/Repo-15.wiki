@@ -17,7 +17,7 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |Portable |7| -|Datum | ++|
 |Maintenance|5|++|Datum |+ |
 |Cost|6| +|Datum |- |
-|Safety|9| ++|Datum |++ |
+|Safety|9| ++|Datum |+ |
 |+ Score| | | | |
 |- Score| | | | |
 |Total| | | | |
