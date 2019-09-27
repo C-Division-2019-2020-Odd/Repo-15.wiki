@@ -32,6 +32,21 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |1 |Safety|++|Because it is automatic |
 
 
+| Design Idea No. | Objective  |Score given  | Justification |
+|----------------|-----------|-------------|-------------|
+|2 | Accurate Capping| 0| |
+|2 | Portable|  0| |
+|2 | Maintenance|  0||
+|2| Cost | 0| |
+|2|Safety|0 | |
+
+
+
+
+
+
+
+
 # SUB FUNCTION
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/IMG_20190915_104702.jpg)
