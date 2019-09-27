@@ -2,7 +2,11 @@
 ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |OBJECTIVES|WEIGHTAGE|
 |---|--|
-
+|Accurate capping| 8|
+|Portable|7 |
+|Maintaince|5 |
+|Cost|6 |
+|Safety|9 |
 
 
 
