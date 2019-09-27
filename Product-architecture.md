@@ -6,9 +6,18 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |----------|---------|
 |Accurate capping|8|
 |Portable|7|
-|Maintaince|5|
+|Maintenance|5|
 |Cost|6|
 |Safety|9|
+
+
+| OBJECTIVES | WEIGHTAGE | DESIGN IDEA 1 |  DESIGN IDEA 2 | DESIGN IDEA 3 |
+|-----------|------------|-------------|-----------------|---------------|
+| Accurate Capping |8 | | | |
+|Portable |7| | | |
+|Maintenance|5| | | |
+|Cost|6| | | |
+|Safety|9| | | |
 
 
 
