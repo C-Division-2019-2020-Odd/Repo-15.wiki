@@ -40,7 +40,13 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 |2| Cost | 0| |
 |2|Safety|0 | |
 
-
+| Design Idea No. | Objective  |Score given  | Justification |
+|----------------|-----------|-------------|-------------|
+|2 | Accurate Capping| 0| |
+|2 | Portable|  0| |
+|2 | Maintenance|  0||
+|2| Cost | 0| |
+|2|Safety|0 | |
 
 
 
