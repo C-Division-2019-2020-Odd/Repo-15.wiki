@@ -13,11 +13,11 @@ ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 
 | OBJECTIVES | WEIGHTAGE | DESIGN IDEA 1 |  DESIGN IDEA 2 | DESIGN IDEA 3 |
 |-----------|------------|-------------|-----------------|---------------|
-| Accurate Capping |8 | |Datum | |
-|Portable |7| |Datum | |
-|Maintenance|5| |Datum | |
-|Cost|6| |Datum | |
-|Safety|9| |Datum | |
+| Accurate Capping |8 |+ |Datum |+ |
+|Portable |7| -|Datum | +|
+|Maintenance|5|+ |Datum |++ |
+|Cost|6| +|Datum |- |
+|Safety|9| +|Datum |++ |
 |+ Score| | | | |
 |- Score| | | | |
 |Total| | | | |
