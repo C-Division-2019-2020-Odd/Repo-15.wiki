@@ -1,6 +1,4 @@
 #Designed Ideas
-![](IMG_20190927_090626.jpg)
-
 
 
 
