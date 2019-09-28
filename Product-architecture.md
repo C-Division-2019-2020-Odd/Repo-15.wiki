@@ -1,4 +1,5 @@
-
+# Designed Ideas
+![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/IMG_20190927_090430.jpg)
 # PUGH CHART
 ASSIGNMENT WEIGHTAGE FOR THE STATED OBJECTIVES
 
