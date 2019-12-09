@@ -194,7 +194,7 @@ void loop() {
 
 ## Flow Chart
 
-
+![](FUN TREE.jpg)
 
 
 ## BILL OF MATERIALS
