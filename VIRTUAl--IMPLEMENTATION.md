@@ -14,6 +14,9 @@
 # SPRINT 2
 
 ## **CAPPING SECTION**
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/Screenshot%20(18).png)
+
  
 ## 3D MODEL
 
