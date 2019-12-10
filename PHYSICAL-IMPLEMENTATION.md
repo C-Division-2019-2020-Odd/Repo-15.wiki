@@ -3,7 +3,7 @@
 
 
 
-
+![](https://github.com/C-Division-2019-2020-Odd/Repo-15/blob/master/IMG_20191210_083551.jpg)
 
 
 HERE IN THE CONVEYOR WE HAVE USED RUBBER BELT OF LENGTH 85cm. 
